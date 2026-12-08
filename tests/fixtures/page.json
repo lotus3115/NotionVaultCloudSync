@@ -1,0 +1,47 @@
+{
+  "before": {
+    "object": "page",
+    "id": "00000000-0000-4000-8000-000000000001",
+    "last_edited_time": "2026-12-06T00:00:00Z",
+    "parent": {
+      "type": "workspace",
+      "workspace": true
+    },
+    "properties": {
+      "title": {
+        "type": "title",
+        "title": [
+          {
+            "plain_text": "試験ページ \"α\""
+          }
+        ]
+      }
+    }
+  },
+  "markdown": {
+    "object": "page_markdown",
+    "id": "00000000-0000-4000-8000-000000000001",
+    "markdown": "# 試験ページ\r\n\r\n合成データです。\r\n",
+    "truncated": false,
+    "unknown_block_ids": []
+  },
+  "after": {
+    "object": "page",
+    "id": "00000000-0000-4000-8000-000000000001",
+    "last_edited_time": "2026-12-06T00:00:00Z",
+    "parent": {
+      "type": "workspace",
+      "workspace": true
+    },
+    "properties": {
+      "title": {
+        "type": "title",
+        "title": [
+          {
+            "plain_text": "試験ページ \"α\""
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "notion_version": "2026-03-11",
+  "max_runtime_seconds": 120,
+  "request_timeout_seconds": 15,
+  "max_retries": 2,
+  "requests_per_second": 1,
+  "reconciliation_days": 7,
+  "max_markdown_bytes": 5242880,
+  "max_current_bytes": 104857600
+}

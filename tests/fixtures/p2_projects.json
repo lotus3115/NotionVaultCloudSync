@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "projects": [
+    {
+      "key": "sample",
+      "display_name": "試験作品",
+      "root_page_ids": [
+        "00000000-0000-0000-0000-000000000001",
+        "00000000-0000-0000-0000-000000000002",
+        "00000000-0000-0000-0000-000000000009"
+      ],
+      "enabled": true
+    },
+    {
+      "key": "second",
+      "display_name": "別作品",
+      "root_page_ids": [
+        "00000000-0000-0000-0000-000000000004"
+      ],
+      "enabled": true
+    },
+    {
+      "key": "disabled",
+      "display_name": "無効",
+      "root_page_ids": [
+        "00000000-0000-0000-0000-000000000063"
+      ],
+      "enabled": false
+    }
+  ]
+}

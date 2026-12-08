@@ -1,0 +1,17 @@
+# NON-EXECUTABLE DESIGN SKETCH — do not copy into .github/workflows.
+# No action SHA, repository, actor, secret, or API mode is approved here.
+# P4-A does not create an executable workflow or enable Actions.
+#
+# Required shape after separate owner approvals:
+# on: workflow_dispatch only; no schedule, push, pull_request, or workflow_run.
+# One ubuntu-24.04 job; timeout-minutes: 3; concurrency:
+#   group: notion-vault-sync
+#   cancel-in-progress: false
+# permissions default to {}; any contents:write grant requires a later gate.
+# Checkout/setup-python must use verified full 40-character upstream SHAs.
+# Never use cache, artifacts, packages, LFS, third-party actions, or pip installs.
+# Revalidate private visibility, repository ID, default branch, actor, and approval
+# before work and before push. Billing/account claims must come from owner review.
+# Keep NOTION_TOKEN away from Git/supervisor steps and Git credentials away from
+# the untrusted isolated worker. No output/body/token/URL in logs or summaries.
+# P4-A intentionally contains no executable YAML keys.

@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+.obsidian/
+_LocalNotes/
+_AIAnalysis/
+_Canvas/
+/vaults/*/_NotionSync/pages/.notion-vault-*.tmp
+
+# Local development artifacts
+/*.zip
+/.p3-fixture-*/
+/.p4b-fixture-*/
+/.p4c-export-*/
+/P4-C_transfer_candidates-*.json
+*.log
